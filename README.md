@@ -17,7 +17,7 @@
 ## في لمحة
 
 <table dir="rtl">
-<tr><td align="right">✍️ <b>تكتب كما تفكّر</b></td><td align="right">عناوين وقوائم ومربعات مهام، تظهر منسّقة وأنت تكتب.</td></tr>
+<tr><td align="right">✍️ <b>تكتب كما تفكّر</b></td><td align="right">عناوين وتنسيق للنص وقوائم مهام، تظهر منسّقة وأنت تكتب.</td></tr>
 <tr><td align="right">🗂️ <b>تجد كل شيء</b></td><td align="right">مجلدات وألوان وتثبيت، وبحث فوري.</td></tr>
 <tr><td align="right">🔔 <b>لا تنسى شيئًا</b></td><td align="right">صور داخل الملاحظة، وتذكير يصلك في موعده.</td></tr>
 <tr><td align="right">🔒 <b>تقفل ما يخصّك</b></td><td align="right">قفل للتطبيق، وقفل مستقل لأي ملاحظة.</td></tr>
@@ -25,7 +25,11 @@
 
 ## ما الذي يقدّمه لك؟
 
-**كتابة مرتّبة بلمسة.** أضف عنوانًا أو قائمة أو مربع مهمة وأنت تكتب، وعلّم المهمة حين تنجزها.
+**كتابة مرتّبة بلمسة.** حوّل السطر إلى عنوان بلمسة، وحدّد كلمات لتجعلها غامقة أو مائلة أو مشطوبة. وما لا تريد أن يراه من ينظر إلى شاشتك غطِّه بشريط داكن، يظهر حين تنقر عليه ويعود مغطّى حين تغلق الملاحظة.
+
+**قوائم مهام.** أنشئ قائمة من زر الإضافة، واكتب كل مهمة في سطرها. وحين تعلّم مهمة تنزل إلى قسم المكتملة أسفل القائمة.
+
+**تراجع عن أي تعديل.** يحفظ التطبيق نسخًا سابقة من كل ملاحظة، فإن حذفت أو غيّرت شيئًا بالخطأ استعدت النسخة التي تريدها.
 
 **ترتيب على طريقتك.** ضع ملاحظاتك في مجلدات، ولوّنها، وثبّت المهم أعلى القائمة. وما لا تحتاجه الآن انقله إلى الأرشيف.
 
@@ -69,14 +73,18 @@
 
 | | |
 |---|---|
-| ✍️ **Write as you think** | Headings, lists and checklists, formatted as you type. |
+| ✍️ **Write as you think** | Headings, text styles and checklists, formatted as you type. |
 | 🗂️ **Find everything** | Folders, colors, pinning and instant search. |
 | 🔔 **Forget nothing** | Pictures inside notes, and reminders that arrive on time. |
 | 🔒 **Lock what is yours** | A lock for the app, and a separate lock for any note. |
 
 ### What it does for you
 
-**Tidy writing with a tap.** Add a heading, a list or a checkbox as you write, and tick tasks off when they are done.
+**Tidy writing with a tap.** Turn a line into a heading with one tap, and select words to make them bold, italic or struck through. Cover anything you don't want someone glancing at your screen to read: it hides under a dark bar, shows when you tap it, and is covered again when you close the note.
+
+**Checklists.** Start a checklist from the add button and write each task on its own line. A ticked task moves down to the Completed section.
+
+**Undo any edit.** The app keeps earlier versions of each note, so if you delete or change something by mistake, you can restore the version you want.
 
 **Organized your way.** Put notes in folders, give them colors, and pin what matters to the top. Move what you don't need right now to the archive.
 
