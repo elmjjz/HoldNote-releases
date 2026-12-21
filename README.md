@@ -46,7 +46,7 @@
 ## التثبيت
 
 1. افتح [صفحة أحدث إصدار](https://github.com/elmjjz/HoldNote-releases/releases/latest) من هاتفك.
-2. نزّل ملف `HoldNote-v1.0.0.apk` وافتحه. إن طلب الهاتف إذنًا بالتثبيت من المتصفح فاسمح به. وإن ظهرت رسالة من Google Play Protect، فاضغط "مزيد من التفاصيل" ثم "التثبيت على أي حال".
+2. نزّل ملف `HoldNote-v1.1.0.apk` وافتحه. إن طلب الهاتف إذنًا بالتثبيت من المتصفح فاسمح به. وإن ظهرت رسالة من Google Play Protect، فاضغط "مزيد من التفاصيل" ثم "التثبيت على أي حال".
 3. افتح التطبيق واكتب الاسم الذي تحب أن يرحّب بك به. الرمز اختياري، وتستطيع تعيينه الآن أو لاحقًا من الإعدادات.
 
 يعمل على أندرويد 8 أو أحدث. وحين يصدر إصدار جديد يخبرك التطبيق ويثبّته بعد موافقتك، وتبقى ملاحظاتك كما هي.
@@ -97,7 +97,7 @@ No account, no ads, no tracking. Your notes are encrypted and stay on your phone
 ### Installing
 
 1. Open the [latest release](https://github.com/elmjjz/HoldNote-releases/releases/latest) on your phone.
-2. Download `HoldNote-v1.0.0.apk` and open it. If the phone asks to allow installs from your browser, allow it. If Google Play Protect shows a warning, tap "More details", then "Install anyway".
+2. Download `HoldNote-v1.1.0.apk` and open it. If the phone asks to allow installs from your browser, allow it. If Google Play Protect shows a warning, tap "More details", then "Install anyway".
 3. Open the app and type the name you'd like to be greeted by. A PIN is optional: set it now or later in Settings.
 
 Requires Android 8 or newer. When a new version is out, the app tells you and installs it once you agree. Your notes stay as they are.

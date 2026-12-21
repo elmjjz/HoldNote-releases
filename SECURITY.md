@@ -13,6 +13,8 @@ How HoldNote encrypts your notes, what it defends against, and where its limits 
 
 With a PIN, the vault key is wrapped twice: first with the PIN key, then with the device key. Without a PIN, only the device key wraps it, and the notes open without asking. Your PIN is never written anywhere.
 
+The wrapped key is saved in one step that cannot stop halfway, so a sudden shutdown during a save leaves either the old copy or the new one.
+
 ## Operations
 
 - **Unlock with PIN.** The device key removes the outer layer, the PIN key removes the inner one, and the vault key opens the database.
@@ -29,6 +31,11 @@ A locked note is a second gate inside the open app. Its text is already in the e
 - Its PIN is separate from the app PIN and is kept only as a salted Argon2id hash.
 - It opens only with its PIN or your fingerprint, and it closes again when the app closes.
 - Wrong PINs count for all locked notes together, with the same waits as above.
+- A locked note from a damaged or altered backup is refused instead of crashing the app.
+
+## Earlier versions
+
+Earlier versions of a note are kept in the same encrypted database, for a limited time and number. They are deleted with the note, are not included in backups, and open only from inside the note, so a locked note's versions need its PIN.
 
 ## Backups
 
@@ -36,7 +43,7 @@ A `.hnote` backup is encrypted with a key derived by Argon2id from a backup pass
 
 ## Network
 
-The only connection is a check for a newer version, and the download when you tap Update. It carries nothing about you or your notes, and you can turn it off in Settings. HoldNote is excluded from Android backups and has no analytics or crash reporting.
+The only connection is a check for a newer version, and the download when you tap Update. Updates are downloaded only from GitHub over a secure connection, and Android installs one only if it carries the same signature as the app you have. It carries nothing about you or your notes, and you can turn it off in Settings. HoldNote is excluded from Android backups and has no analytics or crash reporting.
 
 ## Limits
 
