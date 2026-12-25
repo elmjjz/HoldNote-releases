@@ -1,11 +1,15 @@
 <div align="center">
 
-<a href="https://elmjjz.github.io/HoldNote-releases/"><img src="banner.png" width="760" alt="افتح موقع HoldNote" /></a>
+<img src="icon.png" width="120" alt="HoldNote" />
+
+# HoldNote
 
 **دفتر ملاحظات لأندرويد يبقى على هاتفك، مشفّرًا من أول حرف.**
 
 <a href="https://elmjjz.github.io/HoldNote-releases/"><img src="https://img.shields.io/badge/Website-FFB81C?style=for-the-badge&logo=googlechrome&logoColor=0B0B12" height="34" alt="موقع HoldNote" /></a>
 <a href="https://github.com/elmjjz/HoldNote-releases/releases/latest"><img src="https://img.shields.io/github/v/release/elmjjz/HoldNote-releases?style=for-the-badge&label=Download&labelColor=0B0B12&color=8A5800&logo=android&logoColor=FFB81C" height="34" alt="تنزيل أحدث إصدار" /></a>
+
+<a href="https://elmjjz.github.io/HoldNote-releases/"><img src="banner.png" width="760" alt="افتح موقع HoldNote" /></a>
 
 جرّب شاشات التطبيق من متصفحك في [**موقع HoldNote**](https://elmjjz.github.io/HoldNote-releases/) قبل أن تثبّته.
 
@@ -53,7 +57,7 @@
 ## التثبيت
 
 1. افتح [موقع HoldNote](https://elmjjz.github.io/HoldNote-releases/) أو [صفحة أحدث إصدار](https://github.com/elmjjz/HoldNote-releases/releases/latest) من هاتفك.
-2. نزّل ملف `HoldNote-v1.1.0.apk` وافتحه. إن طلب الهاتف إذنًا بالتثبيت من المتصفح فاسمح به. وإن ظهرت رسالة من Google Play Protect، فاضغط "مزيد من التفاصيل" ثم "التثبيت على أي حال".
+2. نزّل ملف `HoldNote-v1.2.0.apk` وافتحه. إن طلب الهاتف إذنًا بالتثبيت من المتصفح فاسمح به. وإن ظهرت رسالة من Google Play Protect، فاضغط "مزيد من التفاصيل" ثم "التثبيت على أي حال".
 3. افتح التطبيق واكتب الاسم الذي تحب أن يرحّب بك به. الرمز اختياري، وتستطيع تعيينه الآن أو لاحقًا من الإعدادات.
 
 يعمل على أندرويد 8 أو أحدث. وحين يصدر إصدار جديد يخبرك التطبيق ويثبّته بعد موافقتك، وتبقى ملاحظاتك كما هي.
@@ -110,7 +114,7 @@ No account, no ads, no tracking. Your notes are encrypted and stay on your phone
 ### Installing
 
 1. Open the [HoldNote website](https://elmjjz.github.io/HoldNote-releases/) or the [latest release](https://github.com/elmjjz/HoldNote-releases/releases/latest) on your phone.
-2. Download `HoldNote-v1.1.0.apk` and open it. If the phone asks to allow installs from your browser, allow it. If Google Play Protect shows a warning, tap "More details", then "Install anyway".
+2. Download `HoldNote-v1.2.0.apk` and open it. If the phone asks to allow installs from your browser, allow it. If Google Play Protect shows a warning, tap "More details", then "Install anyway".
 3. Open the app and type the name you'd like to be greeted by. A PIN is optional: set it now or later in Settings.
 
 Requires Android 8 or newer. When a new version is out, the app tells you and installs it once you agree. Your notes stay as they are.

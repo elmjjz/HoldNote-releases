@@ -21,7 +21,8 @@ The wrapped key is saved in one step that cannot stop halfway, so a sudden shutd
 - **Unlock with fingerprint.** Offered after a PIN unlock. The fingerprint authorizes the biometric key, which unwraps a second copy of the vault key. The PIN always works as a fallback.
 - **Change PIN.** The vault key is wrapped again with a new salt. The database is not re-encrypted.
 - **Lock.** The vault key is wiped from memory, open notes are cleared from the screen, and the database is closed. This happens after the time you choose in the background, and after the same time without a touch.
-- **Wrong PINs.** After 5 wrong PINs, each new attempt waits 30 s, and the wait doubles every time. The attempt is counted before it is checked, so closing the app does not skip it.
+- **Wrong PINs.** After 5 wrong PINs, each new attempt waits 30 s, and the wait doubles every time. The attempt is counted before it is checked, so closing the app does not skip it. Changing the phone's clock does not shorten the wait, and restarting the phone starts it again.
+- **Choosing a file.** While you pick a backup file, the lock waits up to 3 minutes, or your own time if it is longer.
 
 ## Locked notes
 
@@ -36,6 +37,16 @@ A locked note is a second gate inside the open app. Its text is already in the e
 ## Earlier versions
 
 Earlier versions of a note are kept in the same encrypted database, for a limited time and number. They are deleted with the note, are not included in backups, and open only from inside the note, so a locked note's versions need its PIN.
+
+## Tags, pictures and the widget
+
+Tags and the record behind the "most visited" order are kept in the same encrypted database. A locked note does not show its tags and is not found by them.
+
+A picture you add is stored in the encrypted database in a smaller size. The original stays in your gallery until you agree to move it to the gallery's trash (Android 11 and newer).
+
+The home screen widget has buttons only and never reads your notes. If the app is locked, it asks for the PIN first.
+
+With a PIN set, the recent apps screen shows no picture of your notes. Before Android 13, some phones may still show one.
 
 ## Backups
 
